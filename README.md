@@ -24,7 +24,7 @@
 
 Desarrollador Full Stack con experiencia construyendo interfaces web y móviles con **React**, **Angular**, **TypeScript** y **Tailwind CSS**, además de APIs REST escalables con **NestJS**, **Node.js** y **PostgreSQL**.
 
-He llevado plataformas SaaS y sistemas web a producción con usuarios reales: fundé y desarrollé **NgiCaja** (punto de venta B2B disponible en web, PWA y Android con 109 endpoints y 979 pruebas automatizadas), y en **Digyto Solutions** trabajé en facturación multimoneda con Stripe, guardas fiscales y arquitectura en Angular. Me enfoco en código modular, alta confiabilidad operativa y pipelines de CI/CD con Docker y Linux.
+He llevado plataformas SaaS y sistemas web a entornos de producción y validación piloto: actualmente colaboro en una plataforma SaaS multi-tenant (PropTech) con React, Node.js/Express, Drizzle ORM y PostgreSQL 16 (RLS); fundé y desarrollé **NgiCaja** (punto de venta B2B en web, PWA y Android en beta cerrada/piloto acompañado con 109 endpoints y 979+ pruebas automatizadas); construí **Bank Ledger API** en Java 17 / Spring Boot; y en **Digyto Solutions** (estadía profesional) trabajé en facturación multimoneda con Stripe, guardas fiscales y arquitectura en Angular, NestJS y .NET 8. Me enfoco en código modular, pruebas automatizadas y pipelines CI/CD con Docker y Linux.
 
 Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (protesta profesional realizada en junio de 2026, título en trámite) con promedio general de **9.45 / 10**.
 
@@ -39,6 +39,7 @@ Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (pro
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17"/>
 </p>
 
 ### Backend & Arquitectura
@@ -46,6 +47,7 @@ Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (pro
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Gin"/>
   <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
@@ -56,7 +58,7 @@ Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (pro
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
@@ -68,6 +70,7 @@ Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (pro
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
   <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
@@ -75,7 +78,7 @@ Egresado de Ingeniería en Desarrollo y Gestión de Software por la UTTECAM (pro
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic"/>
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
 </p>
 
@@ -116,11 +119,11 @@ Servicio autocontenido de ingesta y streaming de logs en tiempo real. Alternativ
 
 - Elegí **Go** por su modelo de concurrencia nativo (goroutines + channels)
 - **~46 MiB** de RAM bajo carga máxima
-- Benchmark con **CLI propia** y workers concurrentes:
+- Benchmark local en **store en memoria** con **CLI propia** y workers concurrentes:
   - **19,037 req/s** sostenidos
   - **0 fallos**
   - **p99 de 31 ms** con 100 clientes concurrentes
-- Almacenamiento en memoria o PostgreSQL, sin dependencias pesadas
+- Almacenamiento configurable en memoria o PostgreSQL, sin dependencias pesadas
 
 <a href="https://github.com/lisandro-flores/realtime-logs"><img src="https://img.shields.io/badge/Ver%20Repositorio-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
@@ -129,18 +132,34 @@ Servicio autocontenido de ingesta y streaming de logs en tiempo real. Alternativ
 <tr>
 <td width="50%">
 
-### 🏛️ CMS Institucional — UTTECAM
+### 🏦 Bank Ledger API — Java 17 & Spring Boot
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white"/>
 
-Proyecto institucional contratado. API REST con CRUD para 7 secciones administrables del sitio universitario. Redujo el tiempo de actualización de contenido de días de trámite a **~30 minutos**. El sistema **sigue activo en producción**.
+API REST transaccional de cuentas y transferencias bancarias con arquitectura por capas, `BigDecimal`, prevención de *deadlocks* (`PESSIMISTIC_WRITE` con orden determinista de UUIDs) e idempotencia única en BD.
 
-*Desplegado en servidores institucionales.*
+- **21 pruebas** en verde (JUnit 5, Mockito, MockMvc) en GitHub Actions CI
+- Cobertura **JaCoCo 97.6% líneas / 87.5% ramas**
+
+<a href="https://github.com/lisandro-flores/bank-ledger-api"><img src="https://img.shields.io/badge/Ver%20Repositorio-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%">
 
-### 🔄 Plataforma SaaS — Digyto Solutions
+### 🏛️ CMS Institucional — UTTECAM
+
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white"/>
+
+Proyecto institucional. API REST con CRUD para 7 secciones administrables del sitio universitario. Redujo el tiempo de actualización de contenido de días de trámite a **~30 minutos**. El sistema **sigue activo en producción**.
+
+*Desplegado en servidores institucionales.*
+
+</td>
+</tr>
+<tr>
+<td width="50%" colspan="2">
+
+### 🔄 Plataforma SaaS — Digyto Solutions (Estadía profesional)
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Stripe-008CDD?style=flat&logo=stripe&logoColor=white"/>
 
@@ -164,7 +183,7 @@ Motor de facturación recurrente **multimoneda con Stripe Billing**, webhooks y 
 | 🏫 Institución | 📚 Título | 📅 Estado |
 |:---:|:---:|:---:|
 | **UTTECAM** | Ingeniería en Desarrollo y Gestión de Software | Egresado · Protesta profesional realizada (jun 2026) · Título en trámite · Promedio: **9.45 / 10** |
-| **UTTECAM** | TSU en Desarrollo de Software Multiplataforma | 2022 – 2024 |
+| **UTTECAM** | TSU en Desarrollo de Software Multiplataforma | Titulado (2022 – 2024) |
 
 </div>
 

@@ -4,22 +4,22 @@
   <meta charset="utf-8">
   <title>CV Lisandro Flores Ortega - Full Stack</title>
   <style>
-    @page { size: Letter; margin: 0.42in 0.5in; }
+    @page { size: Letter; margin: 0.35in 0.45in; }
     * { box-sizing: border-box; }
-    body { margin: 0; color: #172033; font-family: Arial, Helvetica, sans-serif; font-size: 8.85pt; line-height: 1.15; }
-    header { text-align: center; margin-bottom: 7px; }
-    h1 { margin: 0 0 2px; font-size: 20pt; letter-spacing: .5px; color: #141827; }
-    .role { font-size: 11.2pt; color: #465064; margin-bottom: 4px; }
-    .contact { font-size: 8.6pt; color: #4d5668; }
-    a { color: #145dcc; text-decoration: none; }
-    h2 { margin: 7px 0 4px; padding-bottom: 2px; border-bottom: 1.5px solid #1967d2; color: #155ec7; font-size: 11.3pt; text-transform: uppercase; letter-spacing: .2px; }
-    h3 { margin: 4px 0 1px; font-size: 9.5pt; }
+    body { margin: 0; color: #172033; font-family: Arial, Helvetica, sans-serif; font-size: 8.3pt; line-height: 1.15; }
+    header { text-align: center; margin-bottom: 5px; }
+    h1 { margin: 0 0 2px; font-size: 18.5pt; letter-spacing: .45px; color: #141827; }
+    .role { font-size: 10.4pt; font-weight: bold; color: #2b3c57; margin-bottom: 3px; }
+    .contact { font-size: 8.2pt; color: #4d5668; margin-bottom: 1px; }
+    a { color: #145dcc; text-decoration: none; white-space: nowrap; }
+    h2 { margin: 5.5px 0 3px; padding-bottom: 1.5px; border-bottom: 1.5px solid #1967d2; color: #155ec7; font-size: 10pt; text-transform: uppercase; letter-spacing: .25px; }
+    h3 { margin: 3.5px 0 1px; font-size: 8.9pt; color: #141827; }
     .meta { font-weight: normal; color: #576174; }
-    p { margin: 0 0 4px; }
-    ul { margin: 1px 0 3px 16px; padding: 0; }
+    p { margin: 0 0 3px; }
+    ul { margin: 1px 0 2.5px 15px; padding: 0; }
     li { margin: 0 0 1px; }
-    .tech { color: #515b6d; font-size: 8.65pt; }
-    .skills p { margin-bottom: 2px; }
+    .tech { color: #515b6d; font-size: 8.15pt; margin-bottom: 2px; }
+    .skills p { margin-bottom: 1.8px; }
     .education { display: flex; justify-content: space-between; gap: 15px; }
     .education > div { width: 50%; }
   </style>
@@ -27,60 +27,60 @@
 <body>
   <header>
     <h1>LISANDRO FLORES ORTEGA</h1>
-    <div class="role">Full Stack Developer · React · Angular · Node.js · NestJS · TypeScript</div>
-    <div class="contact">Tlacotepec de Benito Juárez, Puebla, México · (237) 114-5514 · <a href="mailto:lisandroflores23027@gmail.com">lisandroflores23027@gmail.com</a></div>
+    <div class="role">Full Stack Developer · React · Angular · Node.js · NestJS · TypeScript · PostgreSQL</div>
+    <div class="contact">Puebla, México (Remoto / Híbrido) · (237) 114-5514 · <a href="mailto:lisandroflores23027@gmail.com">lisandroflores23027@gmail.com</a></div>
     <div class="contact"><a href="https://www.linkedin.com/in/lisandro-flores/">linkedin.com/in/lisandro-flores</a> · <a href="https://github.com/lisandro-flores">github.com/lisandro-flores</a> · <a href="https://lisandro-flores.github.io/Lisandro/">lisandro-flores.github.io/Lisandro</a></div>
   </header>
 
   <h2>Perfil</h2>
-  <p>Desarrollador Full Stack con experiencia práctica en el ciclo completo de desarrollo web: desde el modelado de bases de datos SQL y APIs REST seguras (NestJS, Express, PostgreSQL) hasta interfaces web y móviles responsivas (React, Angular, TypeScript, Tailwind CSS). He llevado aplicaciones a entornos publicados y de piloto integrando cobros con Stripe, operación offline y despliegues automatizados con Docker y Linux. Enfocado en escribir código limpio, modular y respaldado por pruebas automatizadas.</p>
+  <p>Desarrollador Full Stack con experiencia práctica en el ciclo completo de aplicaciones web: desde modelado relacional SQL y APIs REST seguras (NestJS, Express, PostgreSQL) hasta interfaces responsivas (React, Angular, TypeScript, Tailwind CSS). He llevado productos a entornos de producción y validación piloto integrando pagos con Stripe, operación Offline-First, pruebas automatizadas (TDD/E2E) y despliegues continuos con Docker y Linux.</p>
 
   <h2>Experiencia</h2>
-  <h3>Desarrollador Full Stack · NgiCode (Iniciativa propia) <span class="meta">| Remoto · abr 2026 – presente</span></h3>
+  <h3>Desarrollador Full Stack (Contrato por proyecto) · Plataforma SaaS multi-tenant (PropTech) <span class="meta">| Remoto · nov 2026 – presente</span></h3>
   <ul>
-    <li>Diseñé y construí NgiCaja (<a href="https://caja.ngicode.com">caja.ngicode.com</a>), plataforma de punto de venta disponible en web, PWA y Android mediante beta cerrada; actualmente se encuentra en validación piloto acompañada.</li>
-    <li>Construí el frontend modular con React 18, Vite, TypeScript y Tailwind CSS, integrando operación Offline-First (IndexedDB/Dexie) y Socket.io.</li>
-    <li>Desarrollé 109 endpoints en 26 módulos con NestJS, Prisma, PostgreSQL y Redis, con JWT (httpOnly), RBAC (4 roles) y aislamiento multi-tenant.</li>
-    <li>Implementé cobro transaccional ACID con llaves de idempotencia, importación de hasta 5,000 productos por Excel/CSV y suscripciones con Stripe.</li>
-    <li>Automaticé 979 tests (Vitest + Jest + Supertest + Cypress) y CI/CD con Docker, GHCR y Traefik en Oracle Cloud (Linux); deploy en 5–7 min.</li>
+    <li>Eliminé condiciones de carrera en transiciones de reservas mediante actualizaciones condicionales atómicas con bloqueo de fila en PostgreSQL 16 (RLS), Node.js/Express y Drizzle ORM, cubiertas con pruebas de integración deterministas.</li>
+    <li>Corregí errores 500 en filtros ORM/enum, flujos de correo transaccional (BullMQ/SendGrid) y un defecto de zonas horarias en calendario; implementé paginación en servidor, contratos compartidos cliente-servidor (Zod + satisfies) y ajuste responsive (390 px) en 15 pantallas con React y TanStack Query.</li>
+    <li>Entregué 10 tickets aceptados por QA y Product Owner en 16 Pull Requests (&lt;400 líneas) aplicando TDD validado por mutaciones, CI con GitHub Actions y evidencia reproducible en Playwright.</li>
   </ul>
 
-  <h3>Desarrollador Full Stack / Backend · Digyto Solutions <span class="meta">| Remoto · ene 2026 – may 2026</span></h3>
+  <h3>Desarrollador Full Stack · NgiCode (Proyecto propio independiente) <span class="meta">| Remoto · abr 2026 – oct 2026 (desarrollo activo)</span></h3>
   <ul>
-    <li>Refactoricé permisos RBAC, onboarding de 6 pasos y conexiones QR en Angular + microservicios NestJS/Sequelize; creé un Page Builder con exportación HTML y Lazy Loading.</li>
-    <li>Desarrollé el motor de suscripciones multimoneda con Stripe Billing, validación de webhooks y control de límites por plan sobre PostgreSQL.</li>
-    <li>Implementé validaciones de cumplimiento fiscal (SAT CFDI 4.0 / e.Firma) y bitácora inmutable de pólizas (PolizaHistorial), evitando sincronizaciones innecesarias en el servidor.</li>
-    <li>Colaboré en un equipo ágil bajo Scrum (Git, Pull Requests y revisión de código), entregando 49 commits en producción a través de módulos frontend y backend.</li>
+    <li>Diseñé y construí NgiCaja (<a href="https://caja.ngicode.com">caja.ngicode.com</a>), plataforma de punto de venta en web, PWA y Android mediante beta cerrada; actualmente en validación piloto acompañada.</li>
+    <li>Construí el frontend modular (React 18, Vite, TypeScript, Tailwind CSS) con operación Offline-First (IndexedDB/Dexie), cola FIFO y sincronización multi-caja en tiempo real con Socket.io.</li>
+    <li>Desarrollé 109 endpoints en 26 módulos (NestJS, Prisma, PostgreSQL, Redis) con JWT (httpOnly), RBAC (4 roles), aislamiento multi-tenant, cobro ACID idempotente, importación de hasta 5,000 productos (Excel/CSV), Stripe y respaldos cifrados AES-256-GCM.</li>
+    <li>Automaticé 979+ pruebas (unitarias, de integración y E2E con Vitest, Jest, Supertest y Cypress) y CI/CD con Docker, GHCR y Traefik en Oracle Cloud (despliegues en 5–7 min).</li>
+  </ul>
+
+  <h3>Desarrollador Full Stack / Backend (Estadía profesional) · Digyto Solutions <span class="meta">| Remoto · ene 2026 – may 2026</span></h3>
+  <ul>
+    <li>Refactoricé permisos RBAC, onboarding de 6 pasos y conexiones QR en Angular + microservicios NestJS/Sequelize; construí un Page Builder con exportación HTML y lazy loading.</li>
+    <li>Desarrollé módulos backend con arquitectura por capas y ORM (.NET 8 / Entity Framework Core sobre PostgreSQL): suscripciones multimoneda con Stripe Billing, webhooks, guardas fiscales (SAT CFDI 4.0 / e.Firma) y auditoría inmutable de pólizas contables.</li>
+    <li>Colaboré en un equipo ágil bajo Scrum (Git, Pull Requests y revisión de código), entregando 49 commits a producción.</li>
   </ul>
 
   <h3>Desarrollador Full Stack / Backend (Proyecto institucional) · UTTECAM <span class="meta">| Tecamachalco, Puebla · ago 2025 – dic 2025</span></h3>
   <ul>
-    <li>Construí y desplegué la API REST (TypeScript, Express, Sequelize, MySQL) y el Dashboard administrativo (React, Vite, Tailwind) para 7 secciones en producción.</li>
-    <li>Implementé seguridad OWASP Top 10 (Helmet, Rate-Limiting, JWT y logs rotativos con Winston), reduciendo la actualización de contenido de días a ~30 minutos.</li>
-    <li>Automaticé scripts de despliegue por FTP, seeds de producción y suites de diagnóstico/auditoría en vivo con Jest y Supertest sobre Linux/cPanel.</li>
+    <li>Construí y desplegué la API REST (TypeScript, Express, Sequelize, MySQL) y el dashboard administrativo (React, Vite, Tailwind) para 7 secciones en producción, reduciendo la actualización de contenido de días a ~30 minutos.</li>
+    <li>Implementé controles de seguridad web alineados a OWASP (Helmet, Rate-Limiting, JWT y logs con Winston), automatización de despliegues, seeds y suites de diagnóstico con Jest y Supertest sobre Linux/cPanel.</li>
   </ul>
 
-  <h2>Proyectos destacados</h2>
-  <h3>NgiCaja — Arquitectura Offline-First y Sincronización Multi-Caja</h3>
-  <p class="tech">React 18 · Vite · IndexedDB (Dexie) · Capacitor · NestJS · Prisma · PostgreSQL · Redis · <a href="https://caja.ngicode.com">caja.ngicode.com</a></p>
-  <p>Motor POS con base de datos local aislada por negocio, reconciliación de inventario en tiempo real (WebSockets + cola FIFO offline), control transaccional de turnos de caja y respaldos automatizados cifrados con AES-256-GCM.</p>
-
+  <h2>Proyecto Destacado</h2>
   <h3>Realtime Log Analytics — Servicio de ingesta y monitoreo de logs en tiempo real</h3>
-  <p class="tech">Go · Gin · WebSockets · PostgreSQL · <a href="https://github.com/lisandro-flores/realtime-logs">github.com/lisandro-flores/realtime-logs</a></p>
-  <p>Servicio autocontenido de ingesta y streaming de logs en tiempo real con panel web integrado para monitorear servicios propios. Construido en Go aprovechando concurrencia nativa (goroutines + channels) con un consumo de ~46 MiB de RAM bajo carga. Benchmark con CLI propia y workers concurrentes: 19,037 req/s, 0 fallos y latencia p99 de 31 ms con 100 clientes.</p>
+  <p class="tech">Go · Gin · WebSockets · PostgreSQL · Docker · <a href="https://github.com/lisandro-flores/realtime-logs">github.com/lisandro-flores/realtime-logs</a></p>
+  <p>Servicio autocontenido de ingesta y streaming de logs en tiempo real con panel web integrado para monitorear servicios propios. Construido en Go con concurrencia nativa (goroutines y channels con backpressure) y consumo de ~46 MiB de RAM bajo carga. Benchmark local en store en memoria con CLI propia y workers concurrentes: 19,037 req/s, 0 fallos y latencia p99 de 31 ms con 100 clientes.</p>
 
   <h2>Habilidades</h2>
   <div class="skills">
-    <p><strong>Frontend:</strong> TypeScript, JavaScript, React, Angular, Vite, Tailwind CSS, React Query, IndexedDB (Dexie), Capacitor, Next.js</p>
-    <p><strong>Backend:</strong> Node.js, NestJS, Express, REST APIs, WebSockets (Socket.io), Webhooks, JWT, RBAC, Go</p>
-    <p><strong>Datos:</strong> PostgreSQL, Supabase, Redis, MySQL, SQL, Prisma ORM, Sequelize, MongoDB</p>
-    <p><strong>Infraestructura y calidad:</strong> Docker, Linux, Oracle Cloud, Traefik, Sentry, CI/CD, Git, Jest, Vitest, Supertest, Cypress · <strong>Inglés:</strong> lectura técnica</p>
+    <p><strong>Frontend:</strong> TypeScript, JavaScript, React, Angular, TanStack Query, Vite, Tailwind CSS, HTML5, CSS3, IndexedDB (Dexie), Capacitor</p>
+    <p><strong>Backend:</strong> Node.js, NestJS, Express, REST APIs, Zod, BullMQ, WebSockets (Socket.io), Webhooks, JWT, RBAC, Go, .NET (C#)</p>
+    <p><strong>Datos:</strong> PostgreSQL (RLS), Redis, MySQL, SQL, Prisma ORM, Drizzle ORM, Sequelize, Entity Framework Core</p>
+    <p><strong>Infraestructura y calidad:</strong> Docker, Linux, Oracle Cloud (OCI), Traefik, Git, GitHub Actions, CI/CD, TDD, Jest, Vitest, Supertest, Cypress, Playwright, Scrum · <strong>Idiomas:</strong> Español (nativo), Inglés técnico (lectura)</p>
   </div>
 
   <h2>Educación</h2>
   <div class="education">
-    <div><strong>Ingeniería en Desarrollo y Gestión de Software</strong><br><span class="meta">UTTECAM · sep 2024 – may 2026 · Protesta profesional (jun 2026) · Título en trámite · Promedio: 9.45</span></div>
-    <div><strong>TSU en Desarrollo de Software Multiplataforma</strong><br><span class="meta">UTTECAM · sep 2022 – sep 2024</span></div>
+    <div><strong>Ingeniería en Desarrollo y Gestión de Software</strong><br><span class="meta">UTTECAM · sep 2024 – may 2026<br>Protesta profesional (jun&nbsp;2026) · Título en trámite · Promedio: 9.45</span></div>
+    <div><strong>TSU en Desarrollo de Software Multiplataforma</strong><br><span class="meta">UTTECAM · sep 2022 – sep 2024 · Titulado</span></div>
   </div>
 </body>
 </html>
